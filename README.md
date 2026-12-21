@@ -24,5 +24,3 @@ The model performs **Named Entity Recognition (NER)** to identify symptom mentio
 ## Evaluation
 - **Metrics:** Precision, Recall, F1-score for symptom extraction.
 - Results and detailed evaluation are described in the MSc thesis:
-
-> Negash Desalegn. (2025). *Bridging the Linguistic Gap in Healthcare: A Multilingual AI Approach for Symptom Extraction in Low-Resource Languages*. Technical University of Munich.
